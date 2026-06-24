@@ -10,8 +10,8 @@ import interfaces.Updateable;
 
 public class Komputer extends Gadget implements CPUReplaceable, GPUReplaceable, RAMReplaceable, Powerable, StorageReplaceable, Updateable{
     public Komputer(String brand, String model, OperatingSystem system, int ramSize, int storageSize, String cpu, String gpu){
-        super(brand, model, null, ramSize, storageSize, null);
-    
+        super(brand, model, null, ramSize, storageSize, cpu, gpu);
+    }
     @Override
     public void turnOn(){
         System.out.println();

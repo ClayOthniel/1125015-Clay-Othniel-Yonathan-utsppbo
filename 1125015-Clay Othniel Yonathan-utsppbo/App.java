@@ -23,7 +23,7 @@ public class App {
                     break;
                 case 0;
                     System.out.print("exit");
-                    break
+                    break;
             }
     }
 }

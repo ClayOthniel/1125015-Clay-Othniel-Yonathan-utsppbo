@@ -7,7 +7,7 @@ import interfaces.Updateable;
 
 public class Handphone extends Gadget implements RAMReplaceable, Powerable, StorageReplaceable, Updateable{
     public Handphone(String brand, String model, OperatingSystem system, int ramSize, int storageSize){
-        super(brand, model, null, ramSize, storageSize, null);
+        super(brand, model, null, ramSize, storageSize);
     }
     
     @Override
